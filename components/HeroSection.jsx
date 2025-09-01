@@ -47,14 +47,14 @@ const HeroSection = () => {
   return (
     <div
       style={{
-        backgroundImage: `url('https://images.unsplash.com/photo-1581783458534-001a466b5487?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')`,
+        backgroundImage: `url('https://images.unsplash.com/photo-1560977466-c02ffbb12189?q=80&w=1925&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}
       className="h-screen w-full flex flex-col items-center justify-between text-white text-center relative overflow-x-hidden"
     >
       {/* Overlay */}
-      <div className="bg-gradient-to-b from-black via-black/90 to-black-/80 inset-0 absolute z-0"></div>
+      <div className="bg-gradient-to-b from-white to-white/60 inset-0 absolute z-0"></div>
 
       <div className="z-20 py-10 flex items-center gap-3">
         <svg
@@ -88,7 +88,7 @@ const HeroSection = () => {
           ></path>{" "}
         </svg>
         <h1
-          className={`${poppins.className} tracking-tighter text-xl md:text-4xl text-white font-semibold`}
+          className={`${poppins.className} tracking-tighter text-xl md:text-4xl text-black font-semibold`}
         >
           Scanlon Electrical Contractors
         </h1>
@@ -98,9 +98,9 @@ const HeroSection = () => {
       <div className="flex flex-col items-center justify-center gap-10 relative z-10">
         {/* Rotating Certification Logo */}
 
-        <div className="flex items-center md:flex-row flex-col gap-3 justify-center">
+        <div className="flex items-center md:flex-row flex-col gap-3 md:gap-0 justify-center">
           <h1
-            className={`${poppins.className} text-4xl md:text-7xl max-w-5xl tracking-tighter text-white text-center w-full`}
+            className={`${poppins.className} text-4xl md:text-7xl max-w-5xl tracking-tighter text-black text-center w-full`}
           >
             Certified by
           </h1>
@@ -126,7 +126,7 @@ const HeroSection = () => {
           </div>
         </div>
         <p
-          className={`${poppins.className} md:text-xl text-white tracking-tight`}
+          className={`${poppins.className} md:text-xl text-black tracking-tighter font-medium`}
         >
           Trusted Electrical Contractors Serving Our Community with Safety,
           Reliability, and Expertise.
