@@ -26,16 +26,16 @@ const sectors = [
 
 const Sectors = () => {
   return (
-    <div className='w-full flex items-center'>
+    <div className='w-full flex md:flex-row flex-col items-center'>
         {sectors.map((sector, index) => (
             <div key={index}
             style={{ backgroundImage: `url(${sector.imageUrl})` , backgroundPosition: 'center', backgroundSize: 'cover'}}
-            className='relative w-full flex flex-col items-center justify-center h-96'
+            className='relative w-full flex flex-col items-center justify-center h-96 group transition-colors duration-500 ease-in-out'
             >
-                <div className='absolute inset-0 bg-black/60 z-0'></div>
+                <div className='absolute inset-0 bg-black/60 group-hover:bg-yellow-400 z-0 transition-colors duration-200 ease-in-out'></div>
                 <div className='relative z-10 max-w-3xl text-center px-5'>
-                    <h2 className={`text-3xl tracking-tighter font-medium text-white mb-4 ${poppins.className}`}>{sector.name}</h2>
-                    <p className={`text-white/90 ${poppins.className} tracking-tighter`}>{sector.description}</p>
+                    <h2 className={`text-5xl tracking-tighter font-medium text-white group-hover:text-black mb-4 ${poppins.className}`}>{sector.name}</h2>
+                    <p className={`text-white/90 ${poppins.className} group-hover:text-black tracking-tighter`}>{sector.description}</p>
                 </div>
             </div>
         ))}

@@ -9,8 +9,8 @@ const poppins = Poppins({
 const CustomFooter = () => {
   return (
     <div className="w-full flex items-center justify-between px-10 bg-white text-white text-center py-10">
-      <div className="flex flex-col items-start">
-        <div className="z-20 py-5 flex items-center gap-3">
+      <div className="flex flex-col md:items-start">
+        <div className="z-20 py-5 flex md:flex-row flex-col items-center md:items-start gap-3">
           <svg
             id="logo-15"
             width="49"
@@ -37,20 +37,72 @@ const CustomFooter = () => {
               fill="#FFDE21"
             ></path>{" "}
           </svg>
-          <h1
-            className={`${poppins.className} tracking-tighter text-lg text-black font-semibold`}
-          >
-            Scanlon Electrical Contractors
-          </h1>
+          <div className="flex flex-col items-center md:items-start">
+            <h1
+              className={`${poppins.className} tracking-tighter text-lg text-black text-center font-semibold`}
+            >
+              Scanlon Electrical Contractors
+            </h1>
+            <div className="flex flex-col md:items-start items-center gap-1 mt-2">
+              <div className="flex items-center gap-1 text-center">
+                <p
+                  className={`${poppins.className} tracking-tight font-medium text-sm text-black`}
+                >
+                  Landline :
+                </p>
+                <a
+                  className={`${poppins.className} tracking-tighter text-sm text-black`}
+                  href="tel:0868443039"
+                >
+                  061 229226
+                </a>
+              </div>
+              <div className="flex items-center gap-1 text-center">
+                <p
+                  className={`${poppins.className} tracking-tight font-medium text-sm text-black`}
+                >
+                  Colin :
+                </p>
+                <a
+                  className={`${poppins.className} tracking-tighter text-sm text-black`}
+                  href="tel:0878443039"
+                >
+                  0878443039
+                </a>
+              </div>
+              <div className="flex items-center gap-1 text-center">
+                <p
+                  className={`${poppins.className} tracking-tight font-medium text-sm text-black`}
+                >
+                  Dave :
+                </p>
+                <a
+                  className={`${poppins.className} tracking-tighter text-sm text-black`}
+                  href="tel:0872972839"
+                >
+                  086 8443039
+                </a>
+              </div>
+              <div className="flex items-center gap-1 text-center">
+                <p
+                  className={`${poppins.className} tracking-tight font-medium text-sm text-black`}
+                >
+                  Email :
+                </p>
+                <a
+                  className={`${poppins.className} tracking-tighter text-sm text-black`}
+                  href="mailto:scanelec@gmail.com"
+                >
+                  scanelec@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
         <p className={`text-black/90 ${poppins.className} tracking-tighter`}>
-          &copy; {new Date().getFullYear()} Scanlon Electrical Contractors.
-          All rights reserved.
+          &copy; {new Date().getFullYear()} Scanlon Electrical Contractors. All
+          rights reserved.
         </p>
-      </div>
-      <div className="flex items-center gap-10">
-        <img src="./logos/aeci.png" alt="" className="h-15 object-contain" />
-        <img src="./logos/cwps.png" alt="" className="h-15 object-contain" />
       </div>
     </div>
   );
